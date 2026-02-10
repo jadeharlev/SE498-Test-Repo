@@ -1,2 +1,5 @@
 # SE498-Test-Repo
-A test repo for SE498 at Chapman University!
+
+By Jade Harlev
+
+That's it. This is the whole repo.
